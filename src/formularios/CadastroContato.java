@@ -60,6 +60,11 @@ public class CadastroContato extends javax.swing.JFrame {
         });
 
         jButton2.setText("Voltar");
+        jButton2.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton2ActionPerformed(evt);
+            }
+        });
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -74,11 +79,11 @@ public class CadastroContato extends javax.swing.JFrame {
                         .addComponent(jButton1))
                     .addComponent(jLabel4)
                     .addComponent(jLabel2)
-                    .addComponent(jTextFieldNome)
                     .addComponent(jLabel3)
                     .addComponent(jTextFieldEmail)
                     .addComponent(jTextFieldCelular, javax.swing.GroupLayout.DEFAULT_SIZE, 305, Short.MAX_VALUE)
-                    .addComponent(jLabel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                    .addComponent(jLabel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(jTextFieldNome))
                 .addGap(44, 44, 44))
         );
         layout.setVerticalGroup(
@@ -123,6 +128,10 @@ public class CadastroContato extends javax.swing.JFrame {
         dao.inserir(ct);
         JOptionPane.showMessageDialog(rootPane, "Contato cadastrado com sucesso");
     }//GEN-LAST:event_jButton1ActionPerformed
+
+    private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
+        this.dispose();
+    }//GEN-LAST:event_jButton2ActionPerformed
 
     
     // Variables declaration - do not modify//GEN-BEGIN:variables
